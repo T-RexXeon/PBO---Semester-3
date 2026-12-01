@@ -1,3 +1,5 @@
+package pos;
+
 import java.awt.*;
 import java.awt.print.PrinterException;
 import java.text.DecimalFormat;
